@@ -44,3 +44,9 @@ Use the `printf()` function.
 <https://github.com/organizations/Salon->
 
 [Salon](https://github.com/organizations/Salon-)
+
+テーブル表示
+
+H1|H2|H3
+---|---|---
+1|2|3
