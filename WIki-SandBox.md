@@ -45,6 +45,10 @@ Use the `printf()` function.
 
 [Salon](https://github.com/organizations/Salon-)
 
+Git
+<http://d.hatena.ne.jp/sotarok/20120219/1329581585>
+<http://transitive.info/article/git/command/push/>
+
 テーブル表示
 
 H1|H2|H3
