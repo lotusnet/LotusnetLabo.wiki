@@ -51,6 +51,10 @@ Git
 
 <http://transitive.info/article/git/command/push/>
 
+[fetchとpullの違い](http://qiita.com/items/e082d64f3f8b424e9b7d)
+
+[Git puu を使うべきでない理由](http://dqn.sakusakutto.jp/2012/11/git_pull.html)
+
 テーブル表示
 
 H1|H2|H3
