@@ -21,6 +21,8 @@
 
 * Adndoroid × SQLite
   * http://techbooster.org/android/application/567/
+  * http://android.roof-balcony.com/shori/strage/sqlite/
+
 
 * Slick
   * [Slickガイド](http://d.hatena.ne.jp/tototoshi/20121204/1354615421)
