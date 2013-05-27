@@ -18,3 +18,6 @@
       * 文字列
   * BLOB
       * バイナリデータ
+
+* Slick
+  * [Slickガイド](http://d.hatena.ne.jp/tototoshi/20121204/1354615421)
