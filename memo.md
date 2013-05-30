@@ -1,3 +1,13 @@
+**Android**
+
+* [Android アプリ開発の初心者が犯す10の間違い](http://japan.internet.com/webtech/20120202/3.html)
+
+* [Android Developers](http://developer.android.com/intl/ja/index.html)
+
+* [Android Training](http://developer.android.com/intl/ja/training/index.html)
+
+**SQLite**
+
 * [SQLite](http://www.sqlite.org/)
 
 * [SQLiteSpy](http://www.forest.impress.co.jp/docs/review/20130510_598881.html)
@@ -23,6 +33,7 @@
   * http://techbooster.org/android/application/567/
   * http://android.roof-balcony.com/shori/strage/sqlite/
 
+**Slick**
 
 * Slick
   * [Slickガイド](http://d.hatena.ne.jp/tototoshi/20121204/1354615421)
