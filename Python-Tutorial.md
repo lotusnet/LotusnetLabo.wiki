@@ -96,3 +96,5 @@ not x     x が True なら False、 x が False なら True
 ```
 * アルゴリズム
     * 逐次実行、分岐、反復処理を組み合わせた処理の手順
+# 3rd Period
+* コレクション
