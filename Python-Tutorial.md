@@ -64,9 +64,11 @@ else:
 ### ---------------
 #反復 -- while
 i = 1
-while i < 10:
+while True:
     print(i)
     i += 1
+    if i > 10:
+        break
 >>> 
 1
 2
@@ -92,3 +94,5 @@ x and y   x と y がどちらも True なら True
           それ以外は False
 not x     x が True なら False、 x が False なら True
 ```
+* アルゴリズム
+    * 逐次実行、分岐、反復処理を組み合わせた処理の手順
